@@ -1,0 +1,5 @@
+Best Parameters:
+{'lr': 0.01, 'hidden_size': 128, 'hidden_layers': 3, 'batch_size': 128, 'activation_function': <class 'torch.nn.modules.activation.ReLU'>}
+
+Test Error (RMSE):
+56552.37890625
